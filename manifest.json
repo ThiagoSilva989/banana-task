@@ -1,25 +1,39 @@
+
 {
-  "background_color": "#ffffff",
+  "id": "/",
+  "name": "Banana Tasks",
+  "short_name": "Banana Tasks",
+  "description": "Organize suas tarefas com leveza.",
+  "lang": "pt-BR",
   "dir": "ltr",
-  "display": "standalone",
-  "name": "pedrolucas.grupo-01.sd.ufersa.dev",
-  "orientation": "any",
-  "scope": "/",
-  "short_name": "pedrolucas.grupo-01.sd.ufersa.dev",
   "start_url": "/",
-  "theme_color": "#ffffff",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#f5d742",
+  "categories": [
+    "productivity",
+    "utilities"
+  ],
   "icons": [
     {
-      "src": "https://pedrolucas.grupo-01.sd.ufersa.dev.br/favicon.svg",
-      "type": "image/svg+xml",
-      "isSquare": false,
-      "isPng": false,
-      "isWebp": false,
-      "isJpg": false,
-      "width": 0,
-      "is512x512": false,
-      "is256x256": false,
-      "is192x192": false
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }
